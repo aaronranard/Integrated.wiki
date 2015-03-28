@@ -22,7 +22,7 @@ The Laravel extension is smart enough to use your existing credentials and confi
 
 > Please note that this is only necessary, if you intend to use the `seeInDatabase` method.
 
-Here's an example that uses an SQLite databte.
+Here's an example that uses an SQLite database.
 
 ```js
 {
