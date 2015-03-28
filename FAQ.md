@@ -9,9 +9,7 @@ use Laracasts\Integrated\Extensions\Selenium;
 
 class SeleniumTest extends Selenium
 {
-    /**
-     * @test
-     */
+    /** @test */
     public function it_sees_alert_box()
     {
         $this->visit('/some-page')
