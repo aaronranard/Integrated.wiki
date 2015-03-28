@@ -47,3 +47,17 @@ Or, if you use MySQL, you might do:
     }
 }
 ```
+
+### Selenium
+
+By default, your Selenium tests will use Firefox, however, you're free to change this. Perhaps you've [setup PhantomJS](https://github.com/detro/ghostdriver) and would prefer to use that. Okay:
+
+```js
+{
+    "baseUrl": "http://localhost:8888",
+
+    "selenium": {
+        "browser": "phantomjs"
+    }
+}
+```
