@@ -30,7 +30,7 @@ java -jar selenium-server-standalone-2.45.0.jar
 
 ## Can I create my own helper methods?
 
-Of course! Just be sure to return `$this` from your method. Here's an example of a registration method (which uses the Laravel extension).
+Of course! Just be sure to return `$this` from your method, so that you may continue chaining. Here's an example of a registration method (which uses the Laravel extension).
 
 ```php
 class ExampleTest extends TestCase
