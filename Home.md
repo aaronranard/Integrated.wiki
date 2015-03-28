@@ -5,3 +5,4 @@ Simple, intuitive integration testing with PHPUnit. For the projects where you'r
 - [Installation and Setup](https://github.com/laracasts/Integrated/wiki/Installation-and-Setup)
 - [Examples](https://github.com/laracasts/Integrated/wiki/Examples)
 - [Learn the API](https://github.com/laracasts/Integrated/wiki/API)
+- [Extras](https://github.com/laracasts/Integrated/wiki/Extras)
