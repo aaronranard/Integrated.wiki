@@ -16,7 +16,7 @@ Or, you may set this in `integrated.json`.
 }
 ```
 
-#### Database Credentials
+### Database Credentials
 
 The Laravel extension is smart enough to use your existing credentials and configuration. For Goutte or Selenium, however, you'll need to tell Integrated about your database connection, username, and password. 
 
