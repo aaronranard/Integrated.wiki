@@ -1,6 +1,8 @@
 
 If you'd like to dig into the API examples from above a bit more, here is what each method call accomplishes.
 
+## All Extensions
+
 #### `visit($uri)`
 
 This will perform a `GET` request to the given `$uri`, while also triggering an assertion to guarantee that a 200 status code was returned.
@@ -188,3 +190,56 @@ $this->visit('/page')->dump();
 ```
 
 This will both dump the response content to the console, and save it to a `tests/logs/output.txt` file, for your review. Please note that this method will `die`. So no tests beyond this call will be fired. Nonetheless, it's great for the times when you need a better look at what you're working with, temporarily of course.
+
+## Selenium
+
+Because Selenium works with an actual browser, there is an [extended API](https://github.com/laracasts/Integrated/blob/master/src/JavaScriptAwareEmulator.php) that is specific to this extension.
+
+> Don't forget that, just as with the rest of the API, you may precede the word "and" to any method, if it helps with readability.
+
+#### `seeInAlert($text, $accept = true)`
+
+If an alert box should be displayed at some point, you can assert that it contains your given text with this method.
+
+```php
+    /** @test */
+    public function it_sees_things_in_alert_boxes()
+    {
+        $this->visit('/page-with-alert')
+             ->seeInAlert('I am an alert');
+    }
+```
+
+
+#### `snap($destination)`
+
+If you'd like to take a snapshot of the current page, doing so is a cinch with Integrated.
+
+```php
+    /** @test */
+    public function it_sees_things_in_alert_boxes()
+    {
+        $this->visit('/page')
+             ->snap();
+             
+    }
+```
+
+By default, a PNG of the current page (at the time you call `snap()`) will be saved to `./tests/logs/screenshot.png`. However, of course, you may override this: `snap('./path/to/save')`.
+
+#### `waitForElement($element, $timeout = 5000)`
+
+In many cases, such as for AJAX requests, you'll want Selenium to wait for a set amount of time, until something displays on the page (such as a confirmation box). In situations such as this, we can instruct Selenium to continue polling the page for an element/tag with the given name or id. Once it finds the element, only then does it continue on to your next assertion.
+
+Because we don't want Selenium to poll forever, a timeout is provided. This defaults to 5 seconds, however, feel free to set this to whatever you want.
+
+```php
+    /** @test */
+    public function it_sees_things_in_alert_boxes()
+    {
+        $this->visit('/page-with-ajax')
+             ->waitForElement('confirmation')
+             ->andSee('Success!');
+             
+    }
+```
