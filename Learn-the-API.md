@@ -101,6 +101,18 @@ The following HTML would satisfy the example above:
 </form>
 ```
 
+#### `attachFile($fileInputName, $absolutePath`)
+
+Imagine that, as part of filling out a form, you need to attach a file. Easy enough!
+
+```php
+$this->visit('/page')
+     ->attachFile('input-name', __DIR__.'/foo.txt')
+     ->press('Submit');
+```
+
+It's important that you provide an absolute path to the file you wish to attach. Don't use a relative path.
+
 #### `press($submitText)`
 
 Not to be confused with `click`, the `press` method is used to submit a form with a submit button that has the given text.
