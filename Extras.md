@@ -1,3 +1,25 @@
+## Laravel with Selenium
+
+Writing tests that execute against a running browser, such as when using the Selenium extension, can be tricky. If you extend the Selenium extension, you won't immediately have access to the Laravel application. This means things like the facades, or even TestDummy, won't be available. To remedy this, import the `Laracasts\Integrated\Services\Laravel\Application` trait. Badabing, badaboom, you're good to go.
+
+```php
+use Laracasts\Integrated\Extensions\Selenium;
+use Laracasts\Integrated\Services\Laravel\Application as Laravel;
+
+class AuthTest extends Selenium {
+
+    use Laravel;
+
+    /** @test */
+    public function it_registers_a_user()
+    {
+        // Reference any Laravel facades and such...
+
+        $this->visit('auth/register')->andDump();
+    }
+
+```
+
 ## Database Transactions
 
 If you're using the Laravel extension of this package, then you may also pull in a trait, which automatically sets up database transactions. By including this trait, after each test completes, your database will be "rolled back" to its original state. For example, if one test you write requires you to populate a table with a few rows. Well, after that test finishes, this trait will clear out those rows automatically.
