@@ -78,3 +78,20 @@ $this->get('/api/posts')
 ```
 
 Assert that the returned JSON from the last response matches the provided array.
+
+## Gotcha
+
+Trying to make a POST request, but keep getting a `VerifyCsrfToken` error? While this may be resolved in a future release of Laravel 5, in the meantime, update `app/Http/Middleware/VerifyCsrfToken.php`, like so:
+
+```php
+public function handle($request, Closure $next)
+{
+	if (app()->environment() == 'testing') {
+		return $next($request);
+	}
+
+	return parent::handle($request, $next);
+}
+```
+
+That should do it!
