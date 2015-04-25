@@ -22,6 +22,8 @@ $this->visit('/page')
 
 > Tip: The word "and" may be prepended to any method call to help with readability. As such, if you wish, you may write: `$this->visit('/page')->andSee('Hello World');`.
 
+To negate the assertion, you may use `notSee`.
+
 #### `click($linkText)` or `follow($linkText)`
 
 To simulate the behavior of clicking a link on the page, the `click` method is your friend.
@@ -54,6 +56,8 @@ $this->visit('/page')
      ->andSee('You are on the next page')
      ->onPage('/next-page');
 ```
+
+To negate the assertion, you may use `notSeePageIs`.
 
 #### `type($text, $selector)` or `fill($text, $selector)`
 
@@ -192,6 +196,14 @@ When calling `verifyInDatabase`, as the two arguments, provide the name of the t
     }
 }
 ```
+
+To negate the assertion, you may use `notSeeInDatabase` or `notVerifyInDatabase`.
+
+#### `seeFile($path)`
+
+To ensure that a file exists, you may use the `seeFile` method. 
+
+To negate the assertion, you may use `notSeeFile`.
 
 #### `dump()`
 
