@@ -8,11 +8,12 @@ composer require laracasts/integrated --dev
 
 ## Step 2: Extend
 
-Integrated comes with three extensions out of the box:
+Integrated comes with four extensions out of the box:
 
 1. Goutte
 2. Selenium
 3. Laravel
+4. Lumen
 
 The API you will use is identical, regardless of the extension (excluding some extras for Selenium). You only need to extend the appropriate class, and you're good to go.
 
@@ -59,6 +60,10 @@ class TestCase extends IntegrationTest {
     // ...
 }
 ```
+
+### Lumen
+
+Lumen is virtually identical to the Laravel extension. The only difference is that, rather than extending `Laracasts\Integrated\Extensions\Laravel`, instead extend `Laracasts\Integrated\Extensions\Lumen` from your `TestCase` class. That's it!
 
 ### Selenium
 
