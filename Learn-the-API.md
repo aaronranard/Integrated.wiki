@@ -167,7 +167,7 @@ $this->visit('/tasks')
 
 When calling `verifyInDatabase`, as the two arguments, provide the name of the table you're interested in, and an array of any attributes for the query.
 
-**Important:** If using the Laravel-specific extension, this package will use your existing database configuration. There's nothing more for you to do. However, if using the Goutte or Selenium extensions, you'll need to create a `integrated.json` file in your project root, and then specify your database connection string. Here's a couple examples:
+**Important:** If using the Laravel-specific extension, this package will use your existing database configuration. There's nothing more for you to do. However, if using the Goutte or Selenium extensions, you'll need to create either a `integrated.json` or `integrated.php` file in your project root, and then specify your database connection string. Here's a couple examples, using the JSON file option:
 
 **SQLite Config**
 
