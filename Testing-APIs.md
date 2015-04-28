@@ -79,6 +79,15 @@ $this->get('/api/posts')
 
 Assert that the returned JSON from the last response matches the provided array.
 
+#### `withHeaders(array $headers)`
+
+```php
+$this->withHeaders(['Accept' => 'application/json'])
+     ->get('/api/posts');
+```
+
+Adds the given headers to the request. It will merge with any headers that have already been set. This has to be called before you make the request.
+
 ## Gotcha
 
 Trying to make a POST request, but keep getting a `VerifyCsrfToken` error? While this may be resolved in a future release of Laravel 5, in the meantime, update `app/Http/Middleware/VerifyCsrfToken.php`, like so:
