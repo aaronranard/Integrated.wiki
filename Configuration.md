@@ -41,7 +41,7 @@ Or, if you use MySQL, you might do:
 ```js
 {
     "pdo": {
-        "connection": "mysql:host=localhost;dbname=myDatabase"
+        "connection": "mysql:host=localhost;dbname=myDatabase",
         "username": "homestead",
         "password": "secret"
     }
