@@ -53,7 +53,7 @@ class ExampleTest extends TestCase
 }
 ```
 
-While certainly not required, notice that we use [TestDummy](github.com/laracasts/testdummy) in the `register` method to quickly whip up attributes for a new user, which we then pass to the registration form. TestDummy is included, when you pull in Integrated, so you're free (and encouraged) to use it. 
+While certainly not required, notice that we use [TestDummy](https://github.com/laracasts/testdummy) in the `register` method to quickly whip up attributes for a new user, which we then pass to the registration form. TestDummy is included, when you pull in Integrated, so you're free (and encouraged) to use it. 
 
 ```
 use Laracasts\TestDummy\Factory as TestDummy;
