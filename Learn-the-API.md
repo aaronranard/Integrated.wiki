@@ -70,15 +70,6 @@ $this->visit('search')
 
 Simply provide the value for the input, and a CSS selector for us to hunt down the input that you're looking for. You may pass an id, element name, or an input with the given "name" attribute. The `fill` method is an alias that does the same thing.
 
-#### `typeByCss($text, $selector)`
-
-Is used if you need to target a more granular CSS property, input[data-stripe="number"], for example.
-
-```php
-$this->visit('pay')
-     ->typeByCss('4242424242424242', 'input[data-stripe="number"]');
-```
-
 #### `tick($name)` or `check($name)`
 
 To "tick" a checkbox, call the `tick` method, and pass either the id or the name of the input.
