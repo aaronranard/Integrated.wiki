@@ -1,5 +1,5 @@
 
-If you'd like to dig into the API examples from above a bit more, here is what each method call accomplishes.
+If you'd like to dig into the API examples from above a bit more, here is what each method call accomplishes...
 
 ## All Extensions
 
