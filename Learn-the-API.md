@@ -1,5 +1,5 @@
 
-If you'd like to dig into the API examples from above a bit more, here is what each method call accomplishes...
+If you'd like to dig into the API examples from above a bit more, here is what each method call accomplishes.
 
 ## All Extensions
 
@@ -37,6 +37,16 @@ While it's easiest if you pass the text content of the desired anchor tag to the
 
 Behind the scenes, this package will determine that destination of the link (the "href"), and make a new "GET" request, accordingly. Alternatively, you may use the `follow()` method. Same thing.
 
+#### `clickAll($elements, $selector, $variable)`
+
+If you have elements that are populated dynamically from your database, like confirmations that a user must check, for example, you should not hardcode them into your tests.
+
+```php
+$this->visit('/confirmations')
+     ->clickAll(App\Confirmation::all(), 'label[for={$1}]', 'slug');
+```
+
+In this example, the Confirmation Model would have a slug field which populates the <label for="{{ $confirmation->slug }}"> field
 
 #### `seePageIs($uri)` and `onPage($uri)`
 
