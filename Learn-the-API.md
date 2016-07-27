@@ -48,9 +48,10 @@ $this->visit('/confirmations')
 
 In this example, the Confirmation Model would have a slug field which populates the 
 ```php
-<label for="{{ $confirmation->slug }}"> field.
+<label for="{{ $confirmation->slug }}"> 
 ```
 
+field.
 
 #### `seePageIs($uri)` and `onPage($uri)`
 
