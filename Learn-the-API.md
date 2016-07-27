@@ -50,8 +50,9 @@ In this example, the Confirmation Model would have a slug field which populates 
 ```php
 <label for="{{ $confirmation->slug }}"> 
 ```
-
 field.
+
+[Example of clickAll in action](http://i.imgur.com/d8c4kkV.gifv)
 
 #### `seePageIs($uri)` and `onPage($uri)`
 
