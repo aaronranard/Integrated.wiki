@@ -46,7 +46,10 @@ $this->visit('/confirmations')
      ->clickAll(App\Confirmation::all(), 'label[for={$1}]', 'slug');
 ```
 
-In this example, the Confirmation Model would have a slug field which populates the <label for="{{ $confirmation->slug }}"> field.
+In this example, the Confirmation Model would have a slug field which populates the 
+```php
+<label for="{{ $confirmation->slug }}"> field.
+```
 
 
 #### `seePageIs($uri)` and `onPage($uri)`
