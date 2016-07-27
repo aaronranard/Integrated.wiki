@@ -1,7 +1,9 @@
 # Integrated
 ## Extends the [Integrated](https://github.com/laracasts/Integrated) repository
 
-Simple, intuitive integration testing with PHPUnit. For the projects where you're less interested in fancy tools and discussions with the business, and more concerned with just ensuring that the dang thing works. :)
+There were some features missing from the Integrated Library that I required in my testing. Initially it was adding a findByCSS method that can be used to target elements that cannot be targeted using findByBody or findByNameOrId.
+
+Now you can pass in any css selector to the click or type elements and it will work as you'd expect.
 
 - [Installation and Setup](https://github.com/aaronjheinen/Integrated/wiki/Installation-and-Setup)
 - [Examples](https://github.com/aaronjheinen/Integrated/wiki/Examples)
